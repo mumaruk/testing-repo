@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+	
+<!-- Mirrored from www.3jon.com/demo/themeforest/html/atma/payment_checkout.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 05 Oct 2025 07:50:16 GMT -->
+<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Payment Checkout | Wellness | Atma</title>
+		<link rel="shortcut icon" href="images/favicon.png" type="image/x-icon" />
+		<link rel="stylesheet" href="css/uikit.min.css" />
+		<link rel="stylesheet" href="css/uikit.components.min.css" />
+		<link rel="stylesheet" href="vendor/css/jquery-ui.min.css" />
+		<link rel="stylesheet" href="custom/css/fonts.css" />
+		<link rel="stylesheet" href="vendor/css/font-awesome.min.css" />
+		<link rel="stylesheet" href="custom/css/style.css" />
+	</head>
+	<body>
+		<!-- ===========================================================================
+			HEADER 
+			================================================================================-->
+		<header class="main-header">
+			<!-- main-nav -->
+			<nav class="uk-navbar main-nav-sport">
+				<div class="uk-container uk-container-center">
+					<a href="home_wellness.html" class="uk-navbar-brand"><img src="images/images_sport/logo.png" alt="main-logo"></a>
+					<!-- main-menu -->
+					<ul class="uk-navbar-nav uk-visible-large uk-float-right">
+						<li  class="uk-parent" data-uk-dropdown>
+							<a href="#">home<i class="uk-icon-plus"></i></a>
+							<div class="uk-dropdown uk-dropdown-navbar uk-dropdown-small">
+								<ul class="uk-nav uk-nav-navbar">
+									<li><a href="home_sport.html">home sport</a></li>
+									<li><a href="home_wellness.html">home wellness</a></li>
+									<li><a href="home_yoga.html">home yoga</a></li>
+								</ul>
+							</div>
+						</li>
+						<li><a href="about_wellness.html">about</a></li>
+						<li class="uk-parent" data-uk-dropdown>
+							<a href="#">classes<i class="uk-icon-plus"></i></a>
+							<div class="uk-dropdown uk-dropdown-navbar uk-dropdown-small">
+								<ul class="uk-nav uk-nav-navbar">
+									<li><a href="classes_wellness.html">all classes</a></li>
+									<li><a href="classes_description_wellness.html">class description</a></li>
+								</ul>
+							</div>
+						</li>
+						<li><a href="events_wellness.html">events</a></li>
+						<li class="uk-parent" data-uk-dropdown>
+							<a href="#">blog<i class="uk-icon-plus"></i></a>
+							<div class="uk-dropdown uk-dropdown-navbar uk-dropdown-small">
+								<ul class="uk-nav uk-nav-navbar">
+									<li><a href="blog_wellness.html">blog fullwidth</a></li>
+									<li><a href="single_post_wellness.html">blog single post</a></li>
+								</ul>
+							</div>
+						</li>
+						<li><a href="contact_wellness.html">contact</a></li>
+						<li class="uk-parent" data-uk-dropdown>
+							<a href="#">shop<i class="uk-icon-plus"></i></a>
+							<div class="uk-dropdown uk-dropdown-navbar uk-dropdown-small">
+								<ul class="uk-nav uk-nav-navbar">
+									<li><a href="shop_sport.html">all products</a></li>
+									<li><a href="product.html">product page</a></li>
+									<li><a href="shopping_bag.html">cart</a></li>
+									<li><a href="payment_checkout.html">checkout</a></li>
+								</ul>
+							</div>
+						</li>
+						<li class="uk-parent" data-uk-dropdown>
+							<a href="#">pages<i class="uk-icon-plus"></i></a>
+							<div class="uk-dropdown uk-dropdown-navbar uk-dropdown-small">
+								<ul class="uk-nav uk-nav-navbar">
+									<li><a href="error.html">error</a></li>
+									<li><a href="comming_soon.html">comming soon</a></li>
+									<li><a href="offline.html">offline</a></li>
+								</ul>
+							</div>
+						</li>
+						<li class="header-cart" data-uk-dropdown="{pos:'bottom-center', delay: 10, remaintime: 400}">
+
+
+							<a href="#"><img src="images/images_sport/cart-icon-white.png" alt="Shopping"></a>
+							<div class="uk-dropdown">
+								<ul class="aside-navigation">
+									<li class="uk-grid uk-grid-small header-cart-dropdown">
+										<div class="uk-width-1-3">
+											<img src="images/images_sport/header_cart_image_01.jpg" alt="Shopping Bag Item">
+										</div>
+										<div class="uk-width-2-3 uk-flex uk-flex-middle">
+											<div>
+												<h5 class="h-5">Gray sweatshirt with logo</h5>
+												<div class="title-line-lg"></div>
+												<p class="uk-text-bold">$45</p>
+											</div>
+										</div>
+									</li>
+									<li class="uk-grid uk-grid-small header-cart-dropdown">
+										<div class="uk-width-1-3">
+											<img src="images/images_sport/header_cart_image_02.jpg" alt="Shopping Bag Item">
+										</div>
+										<div class="uk-width-2-3 uk-flex uk-flex-middle">
+											<div>
+												<h5 class="h-5">White oversizet-shir</h5>
+												<div class="title-line-lg"></div>
+												<p class="uk-text-bold">$128</p>
+											</div>
+										</div>
+									</li>
+								</ul>
+								<p class="uk-text-uppercase uk-text-bold uk-text-right">total: $173</p>
+								<a class="uk-button btn-custom-black link-btn" href="shopping_bag.html">view bag</a>
+							</div>
+						</li>
+						<li class="header-account"><a href="account.html"><img src="images/images_sport/account-icon-white.png" alt="Account"></a></li>
+					</ul>
+					<!-- main-menu end -->
+					<a href="#my-offcanvas" class="uk-navbar-toggle uk-hidden-large uk-float-right" data-uk-offcanvas></a>
+					<div class="uk-navbar-content uk-navbar-center"></div>
+					<!-- offcanvas -->
+					<div id="my-offcanvas" class="uk-offcanvas">
+						<div class="uk-offcanvas-bar">
+							<div class="uk-panel">
+								<ul class="uk-nav uk-nav-offcanvas uk-nav-parent-icon" data-uk-nav="{multiple:true}">
+									<li class="uk-parent">
+										<a href="#">home<i class="uk-icon-plus"></i></a>
+										<ul class="uk-nav-sub uk-nav-parent-icon" data-uk-nav>
+											<li><a href="home_sport.html">home sport</a></li>
+											<li><a href="home_wellness.html">home wellness</a></li>
+											<li><a href="home_yoga.html">home yoga</a></li>
+										</ul>
+									</li>
+									<li><a href="about_wellness.html">about</a></li>
+									<li class="uk-parent">
+										<a href="#">classes<i class="uk-icon-plus"></i></a>
+										<ul class="uk-nav-sub uk-nav-parent-icon" data-uk-nav>
+											<li><a href="classes_wellness.html">all classes</a></li>
+											<li><a href="classes_description_wellness.html">class description</a></li>
+										</ul>
+									</li>
+									<li><a href="events_wellness.html">events</a></li>
+									<li class="uk-parent">
+										<a href="#">blog<i class="uk-icon-plus"></i></a>
+										<ul class="uk-nav-sub uk-nav-parent-icon" data-uk-nav>
+											<li><a href="blog_wellness.html">blog fullwidth</a></li>
+											<li><a href="single_post_wellness.html">blog single post</a></li>
+										</ul>
+									</li>
+									<li><a href="contact_wellness.html">contact</a></li>
+									<li class="uk-parent">
+										<a href="#">shop<i class="uk-icon-plus"></i></a>
+										<ul class="uk-nav-sub uk-nav-parent-icon" data-uk-nav>
+											<li><a href="shop_sport.html">all products</a></li>
+											<li><a href="product.html">product page</a></li>
+											<li><a href="shopping_bag.html">cart</a></li>
+											<li><a href="payment_checkout.html">checkout</a></li>
+										</ul>
+									</li>
+									<li class="uk-parent">
+										<a href="#">pages<i class="uk-icon-plus"></i></a>
+										<ul class="uk-nav-sub uk-nav-parent-icon" data-uk-nav>
+											<li><a href="error.html">error</a></li>
+											<li><a href="comming_soon.html">comming soon</a></li>
+											<li><a href="offline.html">offline</a></li>
+										</ul>
+									</li>
+									<li class="header-cart"><a href="shopping_bag.html"><img src="images/images_sport/cart-icon-white.png" alt="Shopping"></a></li>
+									<li class="header-account"><a href="account.html"><img src="images/images_sport/account-icon-white.png" alt="Account Icon"></a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<!-- offcanvas end -->
+				</div>
+			</nav>
+			<!-- / nav end-->
+			<!-- ===========================================================================
+				HEADER BREADCRUMBS
+				================================================================================-->
+			<section class="header-breadcrumbs">
+				<div class="uk-cover-background uk-position-relative payment-breadcrumbs">
+					<img class="uk-invisible" src="images/images_sport/payment.jpg" alt="About Header Breadcrumbs">
+					<div class="uk-position-cover uk-flex uk-flex-center uk-flex-middle breadcrumbs-wrapper">
+						<div>
+							<ul class="uk-breadcrumb">
+								<li><a href="#">home</a></li>
+								<li><a href="#">shop</a></li>
+								<li><a href="#">shopping bag</a></li>
+								<li class="uk-active"><a href="#">payment</a></li>
+							</ul>
+							<div class="title-line-lg"></div>
+							<h1 class="h-1">payment</h1>
+						</div>
+					</div>
+				</div>
+			</section>
+		</header>
+		<!-- / HEADER END -->
+		<!-- ===========================================================================
+			PAYMENT CHECKOUT
+			================================================================================-->
+		<!-- multistep form -->
+		<section class="payment-steps-form section-padding-top">
+			<div class="uk-container uk-container-center">
+				<div class="uk-grid">
+					<div class="uk-width-1-1">
+						<form id="msform">
+							<div class="uk-grid">
+								<!-- progressbar -->
+								<ul id="progressbar">
+									<li class="active"><span>sign in</span></li>
+									<li><span>delivery</span></li>
+									<li><span>payment</span></li>
+									<li><span>confirmation</span></li>
+								</ul>
+							</div>
+							<!-- fieldsets -->
+							<div class="uk-grid uk-margin-top-remove">
+								<fieldset class="uk-width-medium-6-10 uk-width-large-4-10 payment-sign-in uk-form">
+									<h4 class="h-4">sign in</h4>
+									<div class="title-line-lg"></div>
+									<div class="uk-grid uk-grid-width-1-1 custom-grid-margin">
+										<div><input class="input-custom uk-width-1-1" type="email" placeholder="E-mail"></div>
+										<div><input class="input-custom uk-width-1-1" type="password" placeholder="Password"></div>
+										<div><input class="uk-button btn-custom-black next uk-width-1-1" type="button" name="next" value="sign in"></div>
+										<div>
+											<p><span class="uk-text-bold">Forgot your password?</span>  or  <span class="uk-text-bold">Create an Account</span></p>
+										</div>
+									</div>
+								</fieldset>
+								<fieldset class="uk-width-large-6-10 payment-delivery-info uk-form">
+									<h4 class="h-4">delivery information</h4>
+									<div class="title-line-lg"></div>
+									<div class="uk-grid custom-grid-margin">
+										<div class="uk-width-small-1-2"><input class="input-custom uk-width-1-1" type="text" placeholder="First Name"></div>
+										<div class="uk-width-small-1-2"><input class="input-custom uk-width-1-1" type="text" placeholder="Last Name"></div>
+										<div class="uk-width-small-1-2"><input class="input-custom uk-width-1-1" type="email" placeholder="E-mail"></div>
+										<div class="uk-width-small-1-2"><input class="input-custom uk-width-1-1" type="text" placeholder="Phone Number"></div>
+										<div class="uk-width-small-1-2"><input class="input-custom uk-width-1-1" type="password" placeholder="Create Password"></div>
+										<div class="uk-width-small-1-2"><input class="input-custom uk-width-1-1" type="password" placeholder="Confirm Password"></div>
+										<div class="uk-width-small-1-2"><input class="input-custom uk-width-1-1" type="text" placeholder="Country"></div>
+										<div class="uk-width-small-1-2"><input class="input-custom uk-width-1-1" type="text" placeholder="City"></div>
+										<div class="uk-width-small-1-2"><input class="input-custom uk-width-1-1" type="text" placeholder="Street / Apartment"></div>
+										<div class="uk-width-small-1-2"><input class="input-custom uk-width-1-1" type="text" placeholder="Zip / Postcode"></div>
+										<div class="uk-width-1-1"><input class="uk-button btn-custom-black next" type="button" name="next" value="apply"></div>
+									</div>
+								</fieldset>
+								<fieldset class="uk-width-medium-1-1 payment-payment uk-form">
+									<div class="uk-grid custom-grid-margin">
+										<!-- order-summary -->
+										<div class="uk-width-large-1-2 order-summary">
+											<h4 class="h-4">your order summary</h4>
+											<div class="title-line-lg"></div>
+											<ul class="order-entries border-b2">
+												<li class="uk-grid">
+													<p class="uk-width-2-5">Gray sweatshirt with logo</p>
+													<p class="uk-width-1-5 uk-text-center">Qty: 2</p>
+													<p class="uk-width-1-5 uk-text-right">Total:</p>
+													<p class="uk-width-1-5 uk-text-bold uk-text-right">$90</p>
+												</li>
+												<li class="uk-grid">
+													<p class="uk-width-2-5">Man sleeveless t-shirt</p>
+													<p class="uk-width-1-5 uk-text-center">Qty: 1</p>
+													<p class="uk-width-1-5 uk-text-right">Total:</p>
+													<p class="uk-width-1-5 uk-text-bold uk-text-right">$23</p>
+												</li>
+											</ul>
+											<div class="uk-grid">
+												<div class="uk-width-small-1-2">
+													Edit
+												</div>
+												<div class="uk-width-small-1-2">
+													<ul class="cost-voucher">
+														<li class="uk-grid">
+															<p class="uk-width-2-3 uk-text-uppercase uk-text-bold">item total</p>
+															<p class="uk-width-1-3 uk-text-bold uk-text-right">$113</p>
+														</li>
+														<li class="uk-grid">
+															<p class="uk-width-2-3 uk-text-uppercase uk-text-bold">delivery</p>
+															<p class="uk-width-1-3 uk-text-bold uk-text-right">$10</p>
+														</li>
+														<li class="uk-grid">
+															<p class="uk-width-2-3 uk-text-uppercase uk-text-bold">discount</p>
+															<p class="uk-width-1-3 uk-text-bold uk-text-right">$0</p>
+														</li>
+														<li class="uk-grid">
+															<p class="uk-width-2-3 uk-text-capitalize">+add discount code</p>
+															<p class="uk-width-1-3 uk-text-bold uk-text-right"></p>
+														</li>
+													</ul>
+													<p class="sum-total"><span>total</span><span class="uk-float-right">$123</span></p>
+												</div>
+											</div>
+										</div>
+										<!-- payment-amount -->
+										<div class="uk-width-large-1-2 payment-amount">
+											<h4 class="h-4">payment amount</h4>
+											<div class="title-line-lg"></div>
+											<div class="card-info-form">
+												<div class="uk-grid uk-grid-small custom-grid-margin" data-uk-grid-margin>
+													<div class="uk-width-medium-1-2">
+														<div class="uk-form-select uk-width-1-1" data-uk-form-select>
+															<span class="select-place-holder">Card Type</span>
+															<i class="uk-icon-angle-down uk-float-right"></i>
+															<select>
+																<option value="">Card Type</option>
+																<option value="">Card Type</option>
+															</select>
+														</div>
+													</div>
+													<div class="uk-width-medium-1-2">
+														<input class="input-custom uk-width-1-1" type="text" placeholder="Card Number">
+													</div>
+													<div class="uk-width-1-1">
+														<div class="uk-grid uk-grid-small" data-uk-grid-margin>
+															<div class="uk-width-small-1-4">
+																<div class="uk-form-select uk-width-1-1" data-uk-form-select>
+																	<span class="select-place-holder">Month</span>
+																	<i class="uk-icon-angle-down uk-float-right"></i>
+																	<select>
+																		<option value="">Month</option>
+																		<option value="">Jan</option>
+																	</select>
+																</div>
+															</div>
+															<div class="uk-width-small-1-4">
+																<div class="uk-form-select uk-width-1-1" data-uk-form-select>
+																	<span class="select-place-holder">Year</span>
+																	<i class="uk-icon-angle-down uk-float-right"></i>
+																	<select>
+																		<option value="">Year</option>
+																		<option value="">2016</option>
+																	</select>
+																</div>
+															</div>
+															<div class="uk-width-small-1-2">
+																<input class="input-custom uk-width-1-1" type="text" placeholder="Security Code">
+															</div>
+														</div>
+													</div>
+													<div class="uk-width-1-1">
+														<p class="uk-text-bold">Need a help?</p>
+													</div>
+													<div class="uk-width-3-5">
+														<input class="uk-button btn-custom-black next" type="button" name="next" value="pay now">
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</fieldset>
+								<fieldset class="uk-width-8-10 payment-confirmation uk-form">
+									<figure class="uk-overlay">
+										<img src="images/images_sport/payment-confirmation.jpg" alt="Payment Confirmation">
+										<figcaption class="uk-overlay-panel uk-flex uk-flex-middle">
+											<div>
+												<h2 class="h-2">thank you</h2>
+												<div class="title-line-lg"></div>
+												<p>Your payment <span class="uk-text-bold">#12345</span> was successful</p>
+												<p>Delivery information we sent on your e-mail</p>
+											</div>
+										</figcaption>
+									</figure>
+								</fieldset>
+							</div>
+						</form>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- ===========================================================================
+			FOOTER 
+			================================================================================-->
+		<footer class="mega-footer">
+			<div class="uk-container uk-container-center">
+				<!-- footer-top -->
+				<section class="footer-top">
+					<div class="uk-grid" data-uk-grid-margin>
+						<!-- Footer 1st Column
+							===============================-->
+						<div class="uk-width-medium-4-10 footer-contact-info">
+							<h4 class="h-4">location:</h4>
+							<div class="uk-cover-background uk-position-relative gmap-wrapper">
+								<img class="uk-invisible" src="images/images_wellness/footer_map.png" alt="Google Location Map">
+								<div class="uk-position-cover" id="gmap_canvas"></div>
+							</div>
+							<ul class="contact-info">
+								<li><img class="icon-left" src="images/images_sport/location-icon.png" alt="Location Icon">7508 Pine Street Reisterstown, MD 21136</li>
+								<li><img class="icon-left" src="images/images_sport/phone-icon.png" alt="Phone Icon">(593) 119-7864</li>
+								<li><img class="icon-left" src="images/images_sport/msg-icon.png" alt="Email Icon"><a href="http://www.3jon.com/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="2c4d58414d7349414d45406c49414d4540024f4341">[email&#160;protected]</a></li>
+							</ul>
+						</div>
+						<!-- Footer 2nd Column
+							===============================-->
+						<div class="uk-width-medium-3-10 uk-width-small-1-2">
+							<!-- our club -->
+							<div class="uk-grid">
+								<div class="uk-width-1-1">
+									<h4 class="h-4">our club:</h4>
+									<ul class="our-club uk-grid uk-grid-small uk-grid-width-1-3">
+										<li><a href="#"><img src="images/images_sport/club_photo_01.png" alt="Club Photos"></a></li>
+										<li><a href="#"><img src="images/images_sport/club_photo_02.png" alt="Club Photos"></a></li>
+										<li><a href="#"><img src="images/images_sport/club_photo_03.png" alt="Club Photos"></a></li>
+									</ul>
+								</div>
+							</div>
+							<!-- working hours -->
+							<div class="working-hour">
+								<h4 class="h-4">working hours:</h4>
+								<ul class="contact-info">
+									<li><span class="uk-text-bold">Mon-Fri</span>from 8:00am to 9:00pm</li>
+									<li><span class="uk-text-bold">Sat-Sun</span>from 10:00am to 6:00pm</li>
+								</ul>
+							</div>
+							<!-- classes -->
+							<div class="uk-grid footer-classes">
+								<h4 class="h-4">classes:</h4>
+								<div class="uk-width-1-2">
+									<ul class="uk-list">
+										<li>
+											<a class="uk-text-capitalize uk-text-bold" href="#">rafting<i class="uk-icon-angle-right icon-right"></i></a>
+										</li>
+										<li>
+											<a class="uk-text-capitalize uk-text-bold" href="#">siing<i class="uk-icon-angle-right icon-right"></i></a>
+										</li>
+										<li>
+											<a class="uk-text-capitalize uk-text-bold" href="#">snowboarding<i class="uk-icon-angle-right icon-right"></i></a>
+										</li>
+									</ul>
+								</div>
+								<div class="uk-width-1-2">
+									<ul class="uk-list">
+										<li>
+											<a class="uk-text-capitalize uk-text-bold" href="#">hiking<i class="uk-icon-angle-right icon-right"></i></a>
+										</li>
+										<li>
+											<a class="uk-text-capitalize uk-text-bold" href="#">cycling<i class="uk-icon-angle-right icon-right"></i></a>
+										</li>
+										<li>
+											<a class="uk-text-capitalize uk-text-bold" href="#">camping<i class="uk-icon-angle-right icon-right"></i></a>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						<!-- Footer 3rd Column
+							===============================-->
+						<div class="uk-width-medium-3-10 uk-width-small-1-2 footer-third-col">
+							<h4 class="h-4">social networks:</h4>
+							<ul class="social-networks uk-grid uk-grid-width-1-5">
+								<li><a href="#"><img src="images/images_sport/facebook-icon.png" alt="Facebook Icon"></a></li>
+								<li><a href="#"><img src="images/images_sport/twitter-icon.png" alt="Twitter Icon"></a></li>
+								<li><a href="#"><img src="images/images_sport/instagram-icon.png" alt="Instagram Icon"></a></li>
+								<li><a href="#"><img src="images/images_sport/vimo-icon.png" alt="Vimo Icon"></a></li>
+							</ul>
+							<h4 class="h-4">from instagram:</h4>
+							<ul class="instagram-images uk-grid uk-grid-small uk-grid-width-1-3" data-uk-grid-margin>
+								<li><a href="#"><img src="images/images_sport/instagrame_01.png" alt="Instagram Images"></a></li>
+								<li><a href="#"><img src="images/images_sport/instagrame_02.png" alt="Instagram Images"></a></li>
+								<li><a href="#"><img src="images/images_sport/instagrame_03.png" alt="Instagram Images"></a></li>
+								<li><a href="#"><img src="images/images_sport/instagrame_04.png" alt="Instagram Images"></a></li>
+								<li><a href="#"><img src="images/images_sport/instagrame_05.png" alt="Instagram Images"></a></li>
+								<li><a href="#"><img src="images/images_sport/instagrame_06.png" alt="Instagram Images"></a></li>
+							</ul>
+						</div>
+					</div>
+				</section>
+				<!-- / footer-top end -->
+				<div class="footer-bottom">
+					<div class="uk-grid">
+						<div class="uk-width-1-2 uk-float-left">
+							<p>&copy; 3jon all rights reserved</p>
+						</div>
+						<div class="uk-width-1-2 uk-float-right">
+							<a href="#back-to-top" data-uk-smooth-scroll>
+								<p><i class="uk-icon-angle-up"></i></p>
+								<p>Back to Top</p>
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+		<!-- / FOOTER END -->
+		<!-- Javascripts 
+			===============================================================-->	
+		<script data-cfasync="false" src="../../../../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="vendor/js/jquery-2.2.4.min.js"></script>
+		<script src="vendor/js/jquery-ui.min.js"></script>
+		<script src="js/uikit.min.js"></script> 
+		<script src="js/uikit.components.min.js"></script>
+		<script src="vendor/js/waypoints.min.js"></script> 
+		<script src="vendor/js/jquery.counterup.js"></script>
+		<script src="vendor/js/jquery.flexslider.js"></script>
+		<script src="custom/js/custom.js"></script>
+		<script src='https://maps.googleapis.com/maps/api/js?v=3.exp&amp;key=AIzaSyCmZhoiuy8cT2ORR78A_-gQJ690U14ePlo'></script>
+
+	</body>
+
+<!-- Mirrored from www.3jon.com/demo/themeforest/html/atma/payment_checkout.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 05 Oct 2025 07:50:17 GMT -->
+</html>
